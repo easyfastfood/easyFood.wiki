@@ -15,7 +15,7 @@
     * Dimensão de categoria relativa tanto aos pratos e aos restaurantes.
 
 3. **Pratos**:
-    * Salva todas as informações relativas ao pratos. Também cria a relação de prato a restaurante.
+    * Salva todas as informações relativas aos pratos. Também cria a relação de prato a restaurante.
 
 4. **Usuários**:
     * Salva todas as informações de usuários. Para questões de privacidade, o campo senha é do tipo binary e será usado para salvar apenas a hash da senha.
