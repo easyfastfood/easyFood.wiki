@@ -2,7 +2,7 @@
 
 ## Esquema relacional
 
-![image](https://user-images.githubusercontent.com/17768405/106394962-5aab5700-63de-11eb-9363-66ae3aeb740d.png)
+![image](https://user-images.githubusercontent.com/17768405/106396963-dbbc1b80-63e9-11eb-8478-90f89bab36cf.png)
 
 ***
 
@@ -23,8 +23,5 @@
 5. **dim_horas**:
     * Salva todas as horas, com um intervalo de 1 minuto a 1 minuto.
 
-6. **dim_permutacao_dias**:
-    * Salva em formato de string de bits, todas as combinações possíveis de dias da semana.
-
-7. **dim_cidades**:
+6. **dim_cidades**:
     * Salva as informações sobre todas as cidades do Brasil, com nome CEP e estado.
