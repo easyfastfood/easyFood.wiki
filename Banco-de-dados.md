@@ -20,3 +20,11 @@
 4. **Usuários**:
     * Salva todas as informações de usuários. Para questões de privacidade, o campo senha é do tipo binary e será usado para salvar apenas a hash da senha.
 
+5. **dim_horas**:
+    * Salva todas as horas, com um intervalo de 1 minuto a 1 minuto.
+
+6. **dim_permutacao_dias**:
+    * Salva em formato de string de bits, todas as combinações possíveis de dias da semana.
+
+7. **dim_cidades**:
+    * Salva as informações sobre todas as cidades do Brasil, com nome CEP e estado.
