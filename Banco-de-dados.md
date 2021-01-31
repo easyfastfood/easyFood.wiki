@@ -2,7 +2,7 @@
 
 ## Esquema relacional
 
-![image](https://user-images.githubusercontent.com/17768405/106388207-3d659100-63bc-11eb-9dfa-b764e3807f16.png)
+![image](https://user-images.githubusercontent.com/17768405/106394962-5aab5700-63de-11eb-9363-66ae3aeb740d.png)
 
 ***
 
