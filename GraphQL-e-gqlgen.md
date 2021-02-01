@@ -62,10 +62,11 @@ O arquivo **schema.graphql**, também encontrado na mesma pasta que o **gqlgen.y
 schema: schema.graphql
 
 exec:
-        filename: ./../../pkg/graphql/generated.go
+        filename: ./../../pkg/graphql/gqlgen/generated.go
+
 
 model:
-        filename: ./../../pkg/graphql/models.go
+        filename: ./../../pkg/graphql/models/generated.go
 ```
 
 Assim, estamos especificando que o Schema se encontra no mesmo diretório, com o nome de **schema.graphql**, e o arquivo gerado do servidor GraphQL irá para **pkg/graphql/generated.go**, enquanto que os modelos gerados irão para **pkg/graphql/models.go**. Nós podemos colocar [outros campos](https://gqlgen.com/config/) nesse arquivo também, porém, por enquanto, esses três já são o suficiente para a geração inicial de nossa API GraphQL.
