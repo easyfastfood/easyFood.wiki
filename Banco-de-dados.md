@@ -2,7 +2,7 @@
 
 ## Esquema relacional
 
-![image](https://user-images.githubusercontent.com/17768405/106396963-dbbc1b80-63e9-11eb-8478-90f89bab36cf.png)
+![image](https://user-images.githubusercontent.com/17768405/106786876-cfc09b80-662d-11eb-86f4-29da1b4c13d2.png)
 
 ***
 
@@ -20,8 +20,8 @@
 4. **Usuários**:
     * Salva todas as informações de usuários. Para questões de privacidade, o campo senha é do tipo binary e será usado para salvar apenas a hash da senha.
 
-5. **dim_horas**:
-    * Salva todas as horas, com um intervalo de 1 minuto a 1 minuto.
-
-6. **dim_cidades**:
+5. **dim_cidades**:
     * Salva as informações sobre todas as cidades do Brasil, com nome CEP e estado.
+
+6. **Reviews**:
+    * Salva todos os reviews dados por usuário a um restaurante.
